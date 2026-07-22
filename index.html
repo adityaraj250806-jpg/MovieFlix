@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>CineVault — Stream What Matters</title>
+    <meta name="description" content="CineVault is your ultimate destination for trending movies and binge-worthy web series. Discover, watchlist and stream the best content.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎬</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <input type="checkbox" id="theme-toggle" hidden>
+
+    <!-- Navbar -->
+    <div class="navbar">
+      <a href="#hero" class="logo">🎬 CineVault</a>
+      <input type="checkbox" id="menu-toggle" hidden>
+      <label for="menu-toggle" class="hamburger">&#9776;</label>
+      <div class="nav-links">
+        <a href="#hero">Home</a>
+        <a href="#trending">Movies</a>
+        <a href="#popular">Series</a>
+        <a href="#reviews">Reviews</a>
+        <label for="theme-toggle" class="theme-label">☀️</label>
+      </div>
+    </div>
+
+    <!-- Hero -->
+    <div id="hero" class="hero">
+      <div class="hero-left">
+        <div class="hero-badge">🔥 New Releases Every Friday</div>
+        <h1>Your Ultimate<br><span class="hero-highlight">Movie &amp; Series</span><br>Destination</h1>
+        <p>Stream thousands of blockbusters, binge award-winning series, and discover hidden gems — all in one place.</p>
+        <div class="hero-btns">
+          <a href="#trending"><button class="btn-primary">🎬 Explore Movies</button></a>
+          <a href="#popular"><button class="btn-secondary">📺 Browse Series</button></a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num">10K+</span><span class="stat-label">Titles</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">4K</span><span class="stat-label">Quality</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">50M+</span><span class="stat-label">Viewers</span></div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img src="marvel-avengers-svgrepo-com.svg" alt="CineVault Hero">
+      </div>
+    </div>
+
+    <!-- Trending Movies -->
+    <div id="trending" class="trending">
+      <div class="section-header">
+        <h2>🔥 Trending Movies</h2>
+        <p>Blockbusters everyone is talking about right now</p>
+      </div>
+
+      <div class="movie-cards">
+
+        <div class="card">
+          <img src="https://m.media-amazon.com/images/I/81p+xe8cbnL._AC_SY679_.jpg" alt="Inception">
+          <div class="card-badge">IMDb 8.8</div>
+          <h3>Inception</h3>
+          <p>A thief who steals corporate secrets through dream-sharing technology is given the task of planting an idea.</p>
+          <p class="duration">2h 28m</p>
+          <div class="card-hover-actions">
+            <a href="https://www.primevideo.com" target="_blank"><button class="watch-btn">▶ Watch Now</button></a>
+            <label class="watchlist-toggle">
+              <input type="checkbox" hidden>
+              <span class="icon">+</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://m.media-amazon.com/images/I/71niXI3lxlL._AC_SY679_.jpg" alt="Avengers Endgame">
+          <div class="card-badge">IMDb 8.4</div>
+          <div class="card-hover-actions">
+            <div class="hover-tags">Action &bull; Sci-Fi &bull; Superhero</div>
+            <h3>Avengers: Endgame</h3>
+            <p class="hover-meta">&#11088; 8.4 / 10 &nbsp;&bull;&nbsp; 3h 01m</p>
+            <p class="hover-summary">After the devastating events of Infinity War, the Avengers assemble once more to reverse Thanos' actions.</p>
+            <a href="https://www.hotstar.com" target="_blank"><button class="watch-btn">▶ Watch Now</button></a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="dark_knight.jpg" alt="The Dark Knight">
+          <div class="card-badge">IMDb 9.0</div>
+          <div class="card-hover-actions">
+            <div class="hover-tags">Action &bull; Crime &bull; Thriller</div>
+            <h3>The Dark Knight</h3>
+            <p class="hover-meta">&#11088; 9.0 / 10 &nbsp;&bull;&nbsp; 2h 32m</p>
+            <p class="hover-summary">When the Joker wreaks havoc on Gotham, Batman must accept one of the greatest tests of his ability to fight injustice.</p>
+            <a href="https://www.netflix.com" target="_blank"><button class="watch-btn">▶ Watch Now</button></a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="interstellar.jpg" alt="Interstellar">
+          <div class="card-badge">IMDb 8.7</div>
+          <div class="card-hover-actions">
+            <div class="hover-tags">Sci-Fi &bull; Drama &bull; Adventure</div>
+            <h3>Interstellar</h3>
+            <p class="hover-meta">&#11088; 8.7 / 10 &nbsp;&bull;&nbsp; 2h 49m</p>
+            <p class="hover-summary">A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.</p>
+            <a href="https://www.primevideo.com" target="_blank"><button class="watch-btn">▶ Watch Now</button></a>
+          </div>
+        </div>
+
+
+
+        <div class="card">
+          <img src="meiyazhagan.jpeg" alt="Meiyazhagan">
+          <div class="card-badge">IMDb 8.4</div>
+          <div class="card-hover-actions">
+            <div class="hover-tags">Drama &bull; Friendship</div>
+            <h3>Meiyazhagan</h3>
+            <p class="hover-meta">&#11088; 8.4 / 10 &nbsp;&bull;&nbsp; 2h 25m</p>
+            <p class="hover-summary">A heartwarming Tamil film about friendship, identity and the unexpected bond between two men who cross paths in life's journey.</p>
+            <a href="https://www.primevideo.com" target="_blank"><button class="watch-btn">▶ Watch Now</button></a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="premalu.jpg" alt="Premalu">
+          <div class="card-badge">IMDb 8.0</div>
+          <div class="card-hover-actions">
+            <div class="hover-tags">Romance &bull; Comedy</div>
+            <h3>Premalu</h3>
+            <p class="hover-meta">&#11088; 8.0 / 10 &nbsp;&bull;&nbsp; 2h 20m</p>
+            <p class="hover-summary">A delightful Malayalam romantic comedy following a carefree young man who falls for a girl and navigates the awkwardness of modern love.</p>
+            <a href="https://www.netflix.com" target="_blank"><button class="watch-btn">▶ Watch Now</button></a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://m.media-amazon.com/images/M/MV5BMjMxNjY2MDU1OV5BMl5BanBnXkFtZTgwNzY1MTUwNTM@._V1_FMjpg_UX1000_.jpg" alt="Avengers Infinity War">
+          <div class="card-badge">IMDb 8.4</div>
+          <div class="card-hover-actions">
+            <div class="hover-tags">Action &bull; Sci-Fi &bull; Superhero</div>
+            <h3>Avengers: Infinity War</h3>
+            <p class="hover-meta">&#11088; 8.4 / 10 &nbsp;&bull;&nbsp; 2h 29m</p>
+            <p class="hover-summary">The Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before he devastates the universe.</p>
+            <a href="https://www.hotstar.com" target="_blank"><button class="watch-btn">▶ Watch Now</button></a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="Dhurandhar_poster.jpg" alt="Dhurandhar">
+          <div class="card-badge">IMDb 7.8</div>
+          <div class="card-hover-actions">
+            <div class="hover-tags">Action &bull; Thriller &bull; Crime</div>
+            <h3>Dhurandhar</h3>
+            <p class="hover-meta">&#11088; 7.8 / 10 &nbsp;&bull;&nbsp; 2h 15m</p>
+            <p class="hover-summary">An action-packed Indian heist thriller starring Ranveer Singh, blending style, suspense and high-octane drama in a gripping story.</p>
+            <a href="https://www.netflix.com" target="_blank"><button class="watch-btn">▶ Watch Now</button></a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="with love.jpeg" alt="With Love">
+          <div class="card-badge">IMDb 7.9</div>
+          <div class="card-hover-actions">
+            <div class="hover-tags">Romance &bull; Drama</div>
+            <h3>With Love</h3>
+            <p class="hover-meta">&#11088; 7.9 / 10 &nbsp;&bull;&nbsp; 2h 05m</p>
+            <p class="hover-summary">A touching romantic drama celebrating love in its purest form — the kind that changes you forever and leaves a lasting impression.</p>
+            <a href="https://www.primevideo.com" target="_blank"><button class="watch-btn">▶ Watch Now</button></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Popular Shows -->
+    <div id="popular" class="popular">
+      <div class="section-header">
+        <h2>📺 Popular Web Series</h2>
+        <p>Fan-favourite binge-worthy series you cannot miss</p>
+      </div>
+
+      <div class="show-cards">
+
+        <div class="show-card">
+          <div class="show-img-wrap">
+            <img src="breakingbad.jpg" alt="Breaking Bad">
+            <div class="show-overlay-badge">🏆 Emmy Winner</div>
+          </div>
+          <div class="show-info">
+            <h3>Breaking Bad</h3>
+            <div class="show-meta">
+              <span class="genre-tag">Crime</span>
+              <span class="genre-tag">Drama</span>
+            </div>
+            <p class="seasons-ep">5 Seasons &bull; 62 Episodes</p>
+            <p>A chemistry teacher diagnosed with lung cancer partners with a former student to build a drug empire.</p>
+            <a href="#modal-bb" class="learn-more">Learn More</a>
+          </div>
+        </div>
+
+        <div class="show-card">
+          <div class="show-img-wrap">
+            <img src="strangerthings.jpg" alt="Stranger Things">
+            <div class="show-overlay-badge">🔥 Trending</div>
+          </div>
+          <div class="show-info">
+            <h3>Stranger Things</h3>
+            <div class="show-meta">
+              <span class="genre-tag">Sci-Fi</span>
+              <span class="genre-tag">Horror</span>
+            </div>
+            <p class="seasons-ep">4 Seasons &bull; 42 Episodes</p>
+            <p>When a boy vanishes, a town uncovers a mystery involving secret experiments and supernatural forces.</p>
+            <a href="#modal-st" class="learn-more">Learn More</a>
+          </div>
+        </div>
+
+        <div class="show-card">
+          <div class="show-img-wrap">
+            <img src="Game of Thrones.jpg" alt="Game of Thrones">
+            <div class="show-overlay-badge">👑 All-time Classic</div>
+          </div>
+          <div class="show-info">
+            <h3>Game of Thrones</h3>
+            <div class="show-meta">
+              <span class="genre-tag">Fantasy</span>
+              <span class="genre-tag">Drama</span>
+            </div>
+            <p class="seasons-ep">8 Seasons &bull; 73 Episodes</p>
+            <p>In the mythical lands of Westeros, nine noble families wage a bloody war for control of the Iron Throne, while an ancient, terrifying enemy awakens in the frozen north to threaten all of humanity.</p>
+            <a href="#modal-got" class="learn-more">Learn More</a>
+          </div>
+        </div>
+
+        <div class="show-card">
+          <div class="show-img-wrap">
+            <img src="the falcon and the winter soldier.jpg" alt="The Falcon and the Winter Soldier">
+            <div class="show-overlay-badge">🦸‍♂️ Marvel</div>
+          </div>
+          <div class="show-info">
+            <h3>The Falcon and the Winter Soldier</h3>
+            <div class="show-meta">
+              <span class="genre-tag">Action</span>
+              <span class="genre-tag">Sci-Fi</span>
+            </div>
+            <p class="seasons-ep">1 Season &bull; 6 Episodes</p>
+            <p>Following the events of Avengers: Endgame, Sam Wilson and Bucky Barnes team up in a global adventure.</p>
+            <a href="#modal-falcon" class="learn-more">Learn More</a>
+          </div>
+        </div>
+
+        <div class="show-card">
+          <div class="show-img-wrap">
+            <img src="https://static.tvmaze.com/uploads/images/original_untouched/586/1466410.jpg" alt="Wednesday">
+            <div class="show-overlay-badge">🕷️ Netflix Hit</div>
+          </div>
+          <div class="show-info">
+            <h3>Wednesday</h3>
+            <div class="show-meta">
+              <span class="genre-tag">Mystery</span>
+              <span class="genre-tag">Comedy</span>
+            </div>
+            <p class="seasons-ep">2 Seasons &bull; 16 Episodes</p>
+            <p>Wednesday Addams investigates murders at Nevermore Academy while mastering her psychic powers.</p>
+            <a href="#modal-wed" class="learn-more">Learn More</a>
+          </div>
+        </div>
+
+        <div class="show-card">
+          <div class="show-img-wrap">
+            <img src="https://static.tvmaze.com/uploads/images/original_untouched/599/1498893.jpg" alt="The Family Man">
+            <div class="show-overlay-badge">🇮🇳 Desi Blockbuster</div>
+          </div>
+          <div class="show-info">
+            <h3>The Family Man</h3>
+            <div class="show-meta">
+              <span class="genre-tag">Thriller</span>
+              <span class="genre-tag">Action</span>
+            </div>
+            <p class="seasons-ep">2 Seasons &bull; 19 Episodes</p>
+            <p>A middle-class man who secretly works as an intelligence officer while trying to maintain a happy family life.</p>
+            <a href="#modal-fm" class="learn-more">Learn More</a>
+          </div>
+        </div>
+
+        <div class="show-card">
+          <div class="show-img-wrap">
+            <img src="https://static.tvmaze.com/uploads/images/original_untouched/517/1293627.jpg" alt="Panchayat">
+            <div class="show-overlay-badge">❤️ Fan Favourite</div>
+          </div>
+          <div class="show-info">
+            <h3>Panchayat</h3>
+            <div class="show-meta">
+              <span class="genre-tag">Comedy</span>
+              <span class="genre-tag">Drama</span>
+            </div>
+            <p class="seasons-ep">3 Seasons &bull; 24 Episodes</p>
+            <p>A city-bred IIT graduate serves as a government officer in a remote UP village, hilariously adapting to rural life.</p>
+            <a href="#modal-panch" class="learn-more">Learn More</a>
+          </div>
+        </div>
+
+        <div class="show-card">
+          <div class="show-img-wrap">
+            <img src="https://static.tvmaze.com/uploads/images/original_untouched/619/1549499.jpg" alt="Mirzapur">
+            <div class="show-overlay-badge">🔫 Cult Classic</div>
+          </div>
+          <div class="show-info">
+            <h3>Mirzapur</h3>
+            <div class="show-meta">
+              <span class="genre-tag">Crime</span>
+              <span class="genre-tag">Thriller</span>
+            </div>
+            <p class="seasons-ep">3 Seasons &bull; 30 Episodes</p>
+            <p>The lawless city of Mirzapur is ruled by a ruthless crime lord and his trigger-happy son — a tale of power, revenge and survival.</p>
+            <a href="#modal-mirz" class="learn-more">Learn More</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- User Reviews -->
+    <div id="reviews" class="reviews">
+      <div class="section-header">
+        <h2>💬 User Reviews</h2>
+        <p>Real people, real opinions</p>
+      </div>
+
+      <div class="reviews-split">
+        <div class="review-cards">
+          <div class="review-card">
+            <img src="user.png" alt="Amit">
+            <div class="review-content">
+              <h3>Amit S.</h3>
+              <p class="stars">⭐⭐⭐⭐⭐</p>
+              <p>"Absolutely loved The Dark Knight! Best superhero movie ever made. Ledger's Joker is iconic."</p>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <img src="user.png" alt="Priya">
+            <div class="review-content">
+              <h3>Priya R.</h3>
+              <p class="stars">⭐⭐⭐⭐⭐</p>
+              <p>"Stranger Things kept me hooked till 3am! The 80s nostalgia mixed with horror is just perfect."</p>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <img src="user.png" alt="Rahul">
+            <div class="review-content">
+              <h3>Rahul M.</h3>
+              <p class="stars">⭐⭐⭐⭐</p>
+              <p>"Breaking Bad is the greatest TV show ever made. The transformation of Walter White is unreal."</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review Form -->
+        <div class="review-form-container">
+          <h3>✍️ Share Your Review</h3>
+          <p class="form-subtitle">Tell the world what you thought!</p>
+          <form class="review-form">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="e.g. Aditya Sharma">
+            </div>
+
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="you@example.com">
+            </div>
+
+            <div class="form-group">
+              <label>Your Review</label>
+              <textarea rows="5" placeholder="What did you watch? What did you love?"></textarea>
+            </div>
+
+            <button class="submit-btn">🚀 Submit Review</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <div class="footer-brand">
+        <span class="footer-logo">🎬 CineVault</span>
+        <p>Your ultimate destination for movies &amp; web series.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://www.termsandconditionsgenerator.com/" target="_blank">Terms &amp; Conditions</a>
+        <span class="footer-sep">|</span>
+        <a href="https://www.privacypolicytemplate.net/" target="_blank">Privacy Policy</a>
+        <span class="footer-sep">|</span>
+        <a href="#" target="_blank">Contact Us</a>
+      </div>
+
+      <div class="social-icons">
+        <a href="https://facebook.com" target="_blank">
+          <img src="facebook.png" alt="Facebook">
+        </a>
+        <a href="https://instagram.com" target="_blank">
+          <img src="instagram.png" alt="Instagram">
+        </a>
+        <a href="https://x.com" target="_blank">
+          <img src="x.png" alt="X">
+        </a>
+      </div>
+
+      <a href="#hero" class="back-to-top">↑ Back to Top</a>
+
+      <p class="footer-copy">&copy; 2025 CineVault. All rights reserved.</p>
+    </div>
+
+    <!-- Modals -->
+    <div id="modal-bb" class="modal">
+      <div class="modal-content">
+        <a href="#" class="close-modal">&times;</a>
+        <div class="modal-tag">Crime &bull; Drama &bull; Thriller</div>
+        <h2>Breaking Bad</h2>
+        <p class="modal-meta">&#11088; 9.5 / 10 &nbsp;&bull;&nbsp; 5 Seasons &nbsp;&bull;&nbsp; 62 Episodes</p>
+        <p>A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine in order to secure his family's future. As he descends into the criminal underworld, he transforms from a mild-mannered teacher into a ruthless drug lord.</p>
+        <a href="https://www.netflix.com" target="_blank"><button class="watch-btn modal-watch-btn">▶ Watch on Netflix</button></a>
+      </div>
+    </div>
+
+    <div id="modal-st" class="modal">
+      <div class="modal-content">
+        <a href="#" class="close-modal">&times;</a>
+        <div class="modal-tag">Sci-Fi &bull; Horror &bull; Drama</div>
+        <h2>Stranger Things</h2>
+        <p class="modal-meta">&#11088; 8.7 / 10 &nbsp;&bull;&nbsp; 4 Seasons &nbsp;&bull;&nbsp; 42 Episodes</p>
+        <p>When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces and one strange little girl with extraordinary powers. A love letter to 80s pop culture, with a heart-pounding story.</p>
+        <a href="https://www.netflix.com" target="_blank"><button class="watch-btn modal-watch-btn">▶ Watch on Netflix</button></a>
+      </div>
+    </div>
+
+    <div id="modal-got" class="modal">
+      <div class="modal-content">
+        <a href="#" class="close-modal">&times;</a>
+        <div class="modal-tag">Fantasy &bull; Drama &bull; Action</div>
+        <h2>Game of Thrones</h2>
+        <p class="modal-meta">&#11088; 9.2 / 10 &nbsp;&bull;&nbsp; 8 Seasons &nbsp;&bull;&nbsp; 73 Episodes</p>
+        <p>In the mythical continent of Westeros, powerful noble families engage in a deadly game of political intrigue, betrayal, and war to claim the Iron Throne. As the realms of men tear each other apart, an ancient and terrifying enemy awakens in the frozen north, threatening to destroy the entire world. Based on George R.R. Martin's legendary 'A Song of Ice and Fire' series.</p>
+        <a href="https://www.hotstar.com" target="_blank"><button class="watch-btn modal-watch-btn">▶ Watch on Hotstar</button></a>
+      </div>
+    </div>
+
+    <div id="modal-falcon" class="modal">
+      <div class="modal-content">
+        <a href="#" class="close-modal">&times;</a>
+        <div class="modal-tag">Action &bull; Sci-Fi &bull; Superhero</div>
+        <h2>The Falcon and the Winter Soldier</h2>
+        <p class="modal-meta">&#11088; 7.2 / 10 &nbsp;&bull;&nbsp; 1 Season &nbsp;&bull;&nbsp; 6 Episodes</p>
+        <p>Following the events of "Avengers: Endgame", Sam Wilson (Falcon) and Bucky Barnes (Winter Soldier) team up in a global adventure that tests their abilities and their patience.</p>
+        <a href="https://www.hotstar.com" target="_blank"><button class="watch-btn modal-watch-btn">▶ Watch on Disney+</button></a>
+      </div>
+    </div>
+
+    <div id="modal-wed" class="modal">
+      <div class="modal-content">
+        <a href="#" class="close-modal">&times;</a>
+        <div class="modal-tag">Mystery &bull; Comedy &bull; Horror</div>
+        <h2>Wednesday</h2>
+        <p class="modal-meta">&#11088; 8.1 / 10 &nbsp;&bull;&nbsp; 2 Seasons &nbsp;&bull;&nbsp; 16 Episodes</p>
+        <p>Wednesday Addams is sent to Nevermore Academy where she attempts to master her emerging psychic ability, thwart a monstrous killing spree that has terrorized the local town, and solve the supernatural mystery that embroiled her parents 25 years ago — all while navigating her new and very weird classmates.</p>
+        <a href="https://www.netflix.com" target="_blank"><button class="watch-btn modal-watch-btn">▶ Watch on Netflix</button></a>
+      </div>
+    </div>
+
+    <div id="modal-fm" class="modal">
+      <div class="modal-content">
+        <a href="#" class="close-modal">&times;</a>
+        <div class="modal-tag">Thriller &bull; Action &bull; Drama</div>
+        <h2>The Family Man</h2>
+        <p class="modal-meta">&#11088; 8.7 / 10 &nbsp;&bull;&nbsp; 2 Seasons &nbsp;&bull;&nbsp; 19 Episodes</p>
+        <p>Srikant Tiwari is a middle-class man who works for a special cell of the National Investigation Agency. He tries to protect the nation from terrorists and their plots while simultaneously trying to be a good husband and a good father to his children — a constant juggling act of duty and love.</p>
+        <a href="https://www.primevideo.com" target="_blank"><button class="watch-btn modal-watch-btn">▶ Watch on Prime Video</button></a>
+      </div>
+    </div>
+
+    <div id="modal-panch" class="modal">
+      <div class="modal-content">
+        <a href="#" class="close-modal">&times;</a>
+        <div class="modal-tag">Comedy &bull; Drama &bull; Slice of Life</div>
+        <h2>Panchayat</h2>
+        <p class="modal-meta">&#11088; 8.9 / 10 &nbsp;&bull;&nbsp; 3 Seasons &nbsp;&bull;&nbsp; 24 Episodes</p>
+        <p>An engineering graduate reluctantly takes a government job as a Panchayat secretary in Phulera, a remote village in Uttar Pradesh. Initially frustrated, he gradually discovers the warmth, simplicity and wisdom of village life in this beautifully crafted slice-of-life comedy drama.</p>
+        <a href="https://www.primevideo.com" target="_blank"><button class="watch-btn modal-watch-btn">▶ Watch on Prime Video</button></a>
+      </div>
+    </div>
+
+    <div id="modal-mirz" class="modal">
+      <div class="modal-content">
+        <a href="#" class="close-modal">&times;</a>
+        <div class="modal-tag">Crime &bull; Thriller &bull; Action</div>
+        <h2>Mirzapur</h2>
+        <p class="modal-meta">&#11088; 8.5 / 10 &nbsp;&bull;&nbsp; 3 Seasons &nbsp;&bull;&nbsp; 30 Episodes</p>
+        <p>Set in the heartland of Uttar Pradesh, Mirzapur chronicles the gritty world of crime, drugs and firearms dominated by the Tripathi family. Two brothers get entangled in this world and their fight for survival, power and revenge becomes the backbone of this raw and ruthless crime saga.</p>
+        <a href="https://www.primevideo.com" target="_blank"><button class="watch-btn modal-watch-btn">▶ Watch on Prime Video</button></a>
+      </div>
+    </div>
+
+  </body>
+</html>
