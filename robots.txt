@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Replace this with your actual Vercel domain once deployed
-Sitemap: https://your-vercel-domain.vercel.app/sitemap.xml
+Sitemap: https://movie-flix-ten-liart.vercel.app/sitemap.xml
